@@ -106,7 +106,7 @@ else:
         col.caption(f"{verdict}  \nPays \\${row['Payout']}, expected \\${row['Expected Payout']:.2f}")
 
     st.subheader("Expected Payout by Lender")
-    st.bar_chart(results, x="Lender", y="Expected Payout")
+    st.bar_chart(results, x="Lender", y="Expected Payout", color="#D14D72")
 
 st.divider()
 st.caption("BUS 458 Final Project · Sophie Jones")
